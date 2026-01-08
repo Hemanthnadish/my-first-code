@@ -1,0 +1,11 @@
+set1={"a","b","c","d"}
+set2={"c","e","f","g","h"}
+set1.add(1)
+print(set1)
+set3=set(set2)
+set2.clear()
+print(set2)
+set3.remove("g")
+print(set3)
+print(set1.union(set3))
+print(set1.intersection(set3))
